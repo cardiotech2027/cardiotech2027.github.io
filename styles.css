@@ -1865,3 +1865,22 @@ address {
     break-inside: avoid;
   }
 }
+.session-talk-title {
+  margin: 6px 0 0;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.session-abstracts h3 {
+  font-size: 18px;
+  margin-top: 0;
+}
+.session-tag + .session-abstracts {
+  margin-top: 12px;
+}
+.session-moderator {
+  margin: 14px 0 0;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--muted);
+}

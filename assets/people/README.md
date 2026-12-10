@@ -1,6 +1,6 @@
 # People portraits
 
-Portraits are downloaded unchanged from the public profile pages recorded in [sources.json](sources.json), except portraits supplied directly by speakers (Ana García-Álvarez, Annalaura Mastrangelo, Andreia Pereira, Pedro Correia, José Javier Fuster, Lino Ferreira, Catarina Águas, Andreu Climent, Raúl Sánchez Giménez, Fábio Fernandes), which are square crops of the supplied files. CSS controls display size and cropping. Preserve source attribution when replacing an image.
+Portraits are downloaded unchanged from the public profile pages recorded in [sources.json](sources.json), except portraits supplied directly by speakers (Ana García-Álvarez, Annalaura Mastrangelo, Andreia Pereira, Pedro Correia, José Javier Fuster, Lino Ferreira, Catarina Águas, Andreu Climent, Raúl Sánchez Giménez, Fábio Fernandes, Francisco Dias Cláudio, Lino Gonçalves), which are square crops of the supplied files. CSS controls display size and cropping. Preserve source attribution when replacing an image.
 
 The programme lists Andreu Clemente; the matching Corify founder profile uses Andreu Climent. The published programme label is retained.
 
