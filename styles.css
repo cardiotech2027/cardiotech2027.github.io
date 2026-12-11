@@ -1884,3 +1884,11 @@ address {
   font-style: italic;
   color: var(--muted);
 }
+.session-speakers h3 a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.session-speakers h3 a:hover {
+  color: var(--accent);
+}
