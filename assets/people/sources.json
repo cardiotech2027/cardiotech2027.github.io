@@ -53,8 +53,7 @@
   {
     "name": "António M. Ferreira",
     "file": "antonio-ferreira.jpg",
-    "profile": "https://abccardiol.org/editor/antonio-miguel-ferreira/",
-    "image": "https://abccardiol.org/wp-content/uploads/2026/02/Foto_Antonio-Ferreira-755x1024.x69353.jpeg"
+    "source": "Supplied by the speaker or organisers (circular 300 px portrait); cropped to a square"
   },
   {
     "name": "Andreia Pereira",
@@ -136,5 +135,10 @@
     "name": "Catarina Águas",
     "file": "catarina-aguas.jpg",
     "source": "Supplied by the speaker or organisers (Invited/ and Faculty/ folders); cropped to a square"
+  },
+  {
+    "name": "Jorge Mimoso",
+    "file": "jorge-mimoso.jpg",
+    "source": "Supplied by the speaker or organisers; cropped to a square"
   }
 ]

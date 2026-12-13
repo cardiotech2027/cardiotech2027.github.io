@@ -636,6 +636,11 @@ summary:focus-visible,
   font-size: 15px;
   color: var(--muted);
 }
+.section-side .shuttle-link {
+  display: flex;
+  margin-top: 8px;
+  gap: 10px;
+}
 .schedule {
   border-radius: var(--radius);
   overflow: hidden;
@@ -1174,6 +1179,47 @@ address {
   border-radius: 16px;
   background: var(--line);
 }
+.shuttle {
+  margin-top: 50px;
+}
+.shuttle h3 {
+  font-size: 25px;
+  margin: 0 0 18px;
+}
+.shuttle-days {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.shuttle-day {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+.shuttle-day h4 {
+  font-size: 16px;
+  margin: 0 0 14px;
+  color: var(--accent);
+}
+.shuttle-day ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+.shuttle-day li {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.shuttle-day time {
+  font-weight: 700;
+  color: var(--text);
+}
 .partners {
   display: grid;
   grid-template-columns: 1fr 2fr 1fr;
@@ -1428,6 +1474,9 @@ address {
   .venue-grid {
     grid-template-columns: 1fr 1.2fr;
     gap: 25px;
+  }
+  .shuttle-days {
+    grid-template-columns: 1fr 1fr;
   }
   .partners {
     gap: 25px;
@@ -1750,6 +1799,9 @@ address {
   .venue-grid {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+  .shuttle-days {
+    grid-template-columns: 1fr;
   }
   .venue-grid h2 {
     font-size: 39px;
